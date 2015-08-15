@@ -10,9 +10,12 @@ Within this frame the second index (1) is an indication for the type of data. Fu
 See Inbound and Outbound Telemetry data for more details on the different types of data.
 
 Example frame format telemetry data:
-| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+
+| 0    | 1    | 2               | 3       | 4           | 5     | 6     | 7     | 8     | 9     | 10       |
 | Head | Prim | Threshold Value | Greater | Alarm Level | byte1 | byte2 | byte3 | byte4 | byte5 | End Byte |
- | 0x7E |  |  |  |  |  |  |  |  |  | 0x7E |
+
+test 
+| 0x7E | - | - | - | - | - | - | - | - | - | 0x7E |
 
 Sensor hub data is contained within this telemetry data frame. In this case the Prim or Frame[ 1] byte is 0xFD. 
 The next byte, Frame[ 2] will indicate the number of valid bytes in this frame.

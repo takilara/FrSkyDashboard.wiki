@@ -22,7 +22,7 @@ The data of a single sensor hub data frame can be spread over several telemetry 
 See Sensor Hub Data subframe for details on the sensor hub data frame.
 
 Example frame format sensor hub data:
-| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| 0    | 1    | 2                  | 3          | 4           | 5           | 6           | 7           | 8                      | 9                  | 10       |
 | Head | Prim | Length valid bytes | Not in use | user byte 1 | user byte 2 | user byte 3 | user byte 4 | user byte 5 | user byte 6 | End Byte | 
 | 0x7E | 0xFD | - | - | - | - | - | - | - | - | 0x7E |
  

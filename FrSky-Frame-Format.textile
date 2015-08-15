@@ -131,3 +131,7 @@ Most of these documents are available directly from FrSky product website.
 |Documentation on protocol from Snoopy_Shulz @ rcgroups|http://www.rcgroups.com/forums/showpost.php?p=16608987&postcount=560|
 
 [[wiki|Home]]
+
+
+| test | test2 |
+| a    | b     |

@@ -1,0 +1,31 @@
+h1. DeveloperDocumentation
+
+{{>toc}}
+
+h2. Deloper Guideline
+
+Please use guidelines from here when contributing: [[DevelopmentGuideline]]
+
+h2. Frame Parsing
+
+Information on the FrSky telemetry data protocol: [[frameFormat|FrSky Frame Format]].
+
+h2. Testing
+
+I recommend four levels of testing:
+# Internal frame simulator in the application itself
+# BT connection to the Simulator from the "FrSky Python Dashboard":http://projects.onomato.biz/projects/frsky-pyth-dash
+# BT connection to the FrSky module
+# BT connection to the FrSky module live with the helicopter
+
+h2. Android "tricks"
+
+Global Variables: http://stackoverflow.com/questions/708012/android-how-to-declare-global-variables
+Bluetooth in emulator: http://stackoverflow.com/questions/2175076/how-to-use-bluetooth-in-android-emulator
+[[inkScape|Inkscape for Icons]]
+
+h2. References
+
+|Android Bluetooth Docs|http://developer.android.com/guide/topics/wireless/bluetooth.html|
+|Android Bluetooth Sample|http://developer.android.com/resources/samples/BluetoothChat/src/com/example/android/BluetoothChat/BluetoothChat.html|
+|BlueTerm|http://pymasde.es/blueterm/|
